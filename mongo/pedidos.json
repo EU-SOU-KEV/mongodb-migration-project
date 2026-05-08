@@ -1,0 +1,52 @@
+[
+  {
+    "usuario": {
+      "nombre": "Kevin Saenz",
+      "correo": "kevin@test.com"
+    },
+
+    "productos": [
+      {
+        "nombre": "Laptop Gamer",
+        "cantidad": 1,
+        "precio": 4500
+      },
+      {
+        "nombre": "Mouse Logitech",
+        "cantidad": 2,
+        "precio": 120
+      }
+    ],
+
+    "pago": {
+      "metodo": "Tarjeta",
+      "monto": 4740,
+      "estado": "Aprobado"
+    },
+
+    "estado_pedido": "Enviado"
+  },
+
+  {
+    "usuario": {
+      "nombre": "Laura Gomez",
+      "correo": "laura@test.com"
+    },
+
+    "productos": [
+      {
+        "nombre": "PlayStation 5",
+        "cantidad": 1,
+        "precio": 3200
+      }
+    ],
+
+    "pago": {
+      "metodo": "PSE",
+      "monto": 3200,
+      "estado": "Pendiente"
+    },
+
+    "estado_pedido": "Pendiente"
+  }
+]

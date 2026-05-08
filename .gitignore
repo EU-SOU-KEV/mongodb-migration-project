@@ -1,0 +1,26 @@
+logs/*.log
+.env
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+logs/*.log
+
+# Mongo data
+data/
+
+# Environment
+.env
+
+# VS Code
+.vscode/
+
+# Docker volumes
+mongodb_data/
+
+# System
+.DS_Store
+Thumbs.db

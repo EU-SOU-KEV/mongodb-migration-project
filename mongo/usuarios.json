@@ -1,0 +1,20 @@
+[
+  {
+    "nombre": "Kevin Saenz",
+    "correo": "kevin@test.com",
+    "telefono": "3001111111",
+    "ciudad": "Bogota"
+  },
+  {
+    "nombre": "Laura Gomez",
+    "correo": "laura@test.com",
+    "telefono": "3002222222",
+    "ciudad": "Medellin"
+  },
+  {
+    "nombre": "Carlos Ruiz",
+    "correo": "carlos@test.com",
+    "telefono": "3003333333",
+    "ciudad": "Cali"
+  }
+]

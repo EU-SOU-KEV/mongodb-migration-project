@@ -1,0 +1,39 @@
+services:
+
+  mongo1:
+    image: mongo:7.0
+    container_name: mongo1
+    command: ["--replSet", "rs0"]
+    ports:
+      - "27017:27017"
+
+  mongo2:
+    image: mongo:7.0
+    container_name: mongo2
+    command: ["--replSet", "rs0"]
+    ports:
+      - "27018:27017"
+
+  mongo3:
+    image: mongo:7.0
+    container_name: mongo3
+    command: ["--replSet", "rs0"]
+    ports:
+      - "27019:27017"
+
+  mysql:
+    image: mysql:8.0
+    container_name: mysql_monolith
+
+    ports:
+      - "3306:3306"
+
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: ecommerce_db
+
+    volumes:
+      - ../sql:/docker-entrypoint-initdb.d
+
+volumes:
+  mongodb_data:
